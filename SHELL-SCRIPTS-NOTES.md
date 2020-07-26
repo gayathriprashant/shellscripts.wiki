@@ -20,3 +20,14 @@ elif [ $A != $B ] \
 then \
     echo "They are not equal" \
 fi \
+### **REGULAR EXPRESSIONS** \
+** SED(Stream Editor), ED, AWK, GREP ** \
+sed - used for insert, delete or replace any string in a file \
+Eg: $ sed 's/hello/good/g' file1.txt - This will replace all the hello with good. 'g' is global. \
+If g not specified it will replace only the first occurrence of a sentence \
+
+**LINUX COMMANDS**
+cat, mv, cp, mkdir, rm, rm -rf, more (to go through the file), tail (to go to the end of file), grep (to search) \
+'|' to use the output of one file as input of another, find, head, whereis, which, df -k (disk space) \
+MOUNTING THE FILE SYSTEM : \
+**mount -t file_system_type device_to_mount directory_to_mount_to** \
