@@ -31,3 +31,9 @@ cat, mv, cp, mkdir, rm, rm -rf, more (to go through the file), tail (to go to th
 '|' to use the output of one file as input of another, find, head, whereis, which, df -k (disk space) \
 MOUNTING THE FILE SYSTEM : \
 **mount -t file_system_type device_to_mount directory_to_mount_to** \
+User administrative files : \
+/etc/passwd, /etc/shadow, /etc/group, /etc/gshadow \
+groupadd, groupmod, groupdel (to create, modify and delete groups in /etc/groups) \
+useradd, usermod, userdel (to create, modify and delete user) \
+/etc/syslog, /etc/syslogd.conf (all the system logging information can be found here) \
+Vi editor - to come out of the screen SHIFT+ZZ, :wq! - To save and quit, !q (to exit without saving) \
