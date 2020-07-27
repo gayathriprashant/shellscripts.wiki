@@ -3,7 +3,19 @@ $ cat /etc/shells - to see all the shells in the system \
 BASH - is the advanced shell - extra features \
 **TASKS**
 1. Install and configure httpd on ubuntu or linux \
+ Write manual commands, add logic to the commands and run \
 2. Install jenkins on tomcat server on RHEL / ubuntu \
 3. Find all servers FQDN and uptime and export it to a csv file \
 4. Install and configure ansible setup on AWS cloud \
- 
+**User defined shell scripting of system commands** \
+Write shell script, add the path of the script to the systems pre-defined path \
+$ free -m | awk 'NR==2{print $4,"MB(MegaBytes)"}' ==> To get free RAM size in MB \
+$ export PATH=${PATH}:usr/ec2-user/folder/bin  To add a new path to the PATH directory \
+This will work only at the present terminal and will not work when we reconnect to the server \
+In order to add it permanently, \
+**vi .bash_profile**(In this file add the path) \
+**source .bash_profile**(to run it and take effect) \
+
+
+
+
