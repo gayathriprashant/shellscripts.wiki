@@ -15,6 +15,8 @@ This will work only at the present terminal and will not work when we reconnect 
 In order to add it permanently, \
 **vi .bash_profile**(In this file add the path) \
 **source .bash_profile**(to run it and take effect) \
+echo "$(ls)" ==> will list the files or dir, echo '$(ls)' - will display $(ls), echo $(ls) - will display files or dir in a singleline \
+echo -e "apple \nbanana \n home" - To display in different lines \
 
 
 
