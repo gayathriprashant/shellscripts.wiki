@@ -45,7 +45,10 @@ PS1 - Primary prompt screen - **[ec2-user@ip_address ~]** \
 PS1 - many formats are there like \t, \T, \@ etct \
 To change PS1 permanently export PS1="\u\t.." on .bash_profile or .bashrc file \
 printf - same as echo with advanced features like can be on the center with colors and have any designs \ 
-syntax - printf <format> <arguments> - eg: printf 
+syntax - printf <format> <arguments> - eg: printf \
+PATH_httpd="/var/www/conf/httpd.conf" - this is saved \
+In order to get only the directory **dirname $PATH_httpd**, to get only the filename **basename $PATH_httpd** \
+
 
  
 
