@@ -32,9 +32,19 @@ use select .. case.. esac.. always use *) invalid option at last \
 Loop control commands - break or Continue \
 break - to stop one paticular loop based on a condition, exit - to stop the entire shell script \
 continue - is used to skip current iteration of the loop and continue to next iteration \
+**FOR LOOP - INFINITY** \
+for (( ; ; )) - infinite number of times \
+**WHILE LOOP - INFINITY** \
+while : \
+do... done \
+**free_ram=$(free -mt | grep Total: | awk '{print $4}')** \
+**Automate Server Inventory** \
+Need to find servername, IP address, OS type, uptime, JAVA_version, web_server, web_server_version, tomcat, weblogic - Inventories \
+Find the above inventory and generate it into a CSV file - S_NO,server_name,IP_address,UPtime, \
+PS1 - Primary prompt screen - **[ec2-user@ip_address ~]** \
 
 
-
+ 
 
 
 
