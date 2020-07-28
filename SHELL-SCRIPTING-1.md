@@ -17,6 +17,23 @@ In order to add it permanently, \
 **source .bash_profile**(to run it and take effect) \
 echo "$(ls)" ==> will list the files or dir, echo '$(ls)' - will display $(ls), echo $(ls) - will display files or dir in a singleline \
 echo -e "apple \nbanana \n home" - To display in different lines \
+echo -n "This is my base this is what i want" - the next line will come immediately \
+$ env - to get the system defined variables like $USER, $PATH, $SHELL etc \
+**FOR LOOPS** \
+for a in $(seq 1 10) \
+do \
+  echo "Print my message 10 times" \
+done \
+Loops - FOR, WHILE, UNTIL, SELECT \
+Sequence of numbers - SEQ, BRACE - eg: seq startnum step endnumber - seq 1 2 10 - Ans - 1,3,5,7,9 \
+BRACE expansion - echo {start..end}, echo {start..end..step} \
+SELECT loop - For select loop you need to enter the number in the list \
+use select .. case.. esac.. always use *) invalid option at last \
+Loop control commands - break or Continue \
+break - to stop one paticular loop based on a condition, exit - to stop the entire shell script \
+continue - is used to skip current iteration of the loop and continue to next iteration \
+
+
 
 
 
