@@ -42,7 +42,10 @@ do... done \
 Need to find servername, IP address, OS type, uptime, JAVA_version, web_server, web_server_version, tomcat, weblogic - Inventories \
 Find the above inventory and generate it into a CSV file - S_NO,server_name,IP_address,UPtime, \
 PS1 - Primary prompt screen - **[ec2-user@ip_address ~]** \
-
+PS1 - many formats are there like \t, \T, \@ etct \
+To change PS1 permanently export PS1="\u\t.." on .bash_profile or .bashrc file \
+printf - same as echo with advanced features like can be on the center with colors and have any designs \ 
+syntax - printf <format> <arguments> - eg: printf 
 
  
 
