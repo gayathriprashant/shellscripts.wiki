@@ -3,4 +3,20 @@ How to declare an array in shell scripting ? \
 eg: date_array=($(date)) , echo "${date_array[@]}" - This will take the date command in an array \
 if [ $(whoami) != "root" ] - to see if it is in root with sudo privileges or not \
 **sudo yum remove git wget vim** - This will remove installed software \
+**OUTPUT REDIRECTION :** \ 
+'>' - Will help to create a file and move the output to a new file. IF used again, will replace the previous content and override \
+'>>' - This will append the new content will not override \
+**INPUT REDIRECTION:** \
+'<' - To provide the input \
+**PIPELINE '|' : ** - Input of one command is output of next command using '|' - eg: ls | grep filename \
+How to separate STDOUT and STDERR ?  \
+STDIN - 0, STDOUT - 1, STDERR - 2 \ 
+Eg: ls 1>success.txt 2>error.txt (It will store the status of the command in appropriate file), jghskjgh 1>succ.txt 2>err.txt \
+Eg: java -version 1>java_ver.txt 2>java_ver.txt (to store either success or error in the same file) \
+or java -version 1>java_ver.txt 2>&1 (Store the error in the same file as success "2>&1") \
+or java -version &> java_ver.txt \
+'1>' or '2>' or '2>&1' or '&>' \
+
+
+
 
