@@ -48,8 +48,16 @@ printf - same as echo with advanced features like can be on the center with colo
 syntax - printf <format> <arguments> - eg: printf \
 PATH_httpd="/var/www/conf/httpd.conf" - this is saved \
 In order to get only the directory **dirname $PATH_httpd**, to get only the filename **basename $PATH_httpd** \
-
-
+**Eg: $path_info="/tmp/user/apache.xy.tar.tz"** \
+echo "{$path_info%tar.tz}" - output: /tmp/user/apache.xy, echo "{$path_info#/tmp/}" - output: user/apache.xy.tar.tz \
+echo "{$path_info%%.*}" - output: /tmp/user/apache.xy (it will remove all the dots) \
+echo "${path_tmp#*.}" - xy.tar.tz, echo "${path_tmp##*.}" - tz (will remove everything before the last "." \
+**AWK command** \
+syntax : awk options 'pattern/condition {action}' filename command | awk options 'pattern/condition {action}' \ 
+awk 'BEGIN {start_action} pattern/condition {action} END {stop_action}' filename \
+eg: awk -f script.awk filename (logic can be written in .awk file) \
+BEGIN - it is performed before reading the file, END - It is performed after processing the file \
+**EG:** **awk 'BEGIN { print "=========Starting AWK action========" } /root/ { print NR, $2} END { print "=================END of AWK  \ Action==========" }' /etc/passwd** \
  
 
 
