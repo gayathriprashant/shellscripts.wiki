@@ -57,7 +57,11 @@ syntax : awk options 'pattern/condition {action}' filename command | awk options
 awk 'BEGIN {start_action} pattern/condition {action} END {stop_action}' filename \
 eg: awk -f script.awk filename (logic can be written in .awk file) \
 BEGIN - it is performed before reading the file, END - It is performed after processing the file \
-**EG:** **awk 'BEGIN { print "=========Starting AWK action========" } /root/ { print NR, $2} END { print "=================END of AWK  \ Action==========" }' /etc/passwd** \
+**EG:** **awk 'BEGIN { print "=========Starting AWK action========" } /root/ { print NR, $2} END { print "=================END of AWK  \ Action==========" }' /etc/passwd**  ==> the same script from BEGIN till end can be created as script.awk file and passed as \
+awk -f script.awk /etc/passwd \
+BEGIN - can be used to initialize a variable, eg: awk ' BEGIN { a=5 ; print a }' - multiple statements separated by ";" \
+#!/bin/awk -f and the remaining command from BEGIN to END in .awk file and run \
+
  
 
 
