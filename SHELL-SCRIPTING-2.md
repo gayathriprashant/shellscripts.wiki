@@ -16,6 +16,7 @@ Eg: java -version 1>java_ver.txt 2>java_ver.txt (to store either success or erro
 or java -version 1>java_ver.txt 2>&1 (Store the error in the same file as success "2>&1") \
 or java -version &> java_ver.txt \
 '1>' or '2>' or '2>&1' or '&>' \
+echo [-e, -n, -E] --> \n, \t, \T, \v, \b, \r, \c,\a, \\(eliminates the special purpose \
 
 
 
