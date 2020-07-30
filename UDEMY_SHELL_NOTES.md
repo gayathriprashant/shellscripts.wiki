@@ -68,5 +68,11 @@ Eg: grep -E "xf{2,}" file1.txt - f must be min 2 times max any time \
 **IMPORTANT COMMAND : ** \
 To find the ipv4 address from a file  - 10.0.9.7, 192.3.45.6, 4567.89.9.9 \ 
 Eg: cat file1.txt | grep "\b[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\b" - it will eliminate 4567 number \
-CUT COMMAND -  
+CUT COMMAND -  It is used to get the character from a set of lines in a file \
+Eg: cut -c 1 file1.txt - will get only the first character, cut -c 4,9 file1.txt, cut -c 4-9 file1.txt \
+cut -c 4- file1.txt, cut -c -10 file1.txt \
+FIELDS - must be separated by tab space, or if it is separated by anything else need to mention that \
+EG : cut -f 1 file1.txt, cut -f 1-3 file1.txt - This will work only if fields are separated by tab \
+root:etc:/root:file:xyz ==> cut -d ':' -f 2 file1.txt ==> output - etc - this will consider : as a delimiter \
+
  
