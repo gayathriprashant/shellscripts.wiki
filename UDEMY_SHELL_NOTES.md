@@ -22,5 +22,16 @@ eg: #!/bin/bash   ./start_httpd.sh    ./stop_httpd.sh - This can be executed thi
 **To use the variable from other scripts or create a separate variables file and call the variables** \
 Eg: file1.sh (#!/bin/bash test="Testing value"), file2.sh (#!/bin/bash  source ./file1.sh echo "$test") \
 Eg: variables(filename) (x=10 y=20), test.sh (#!/bin/bash source ./variables echo "$x, $y") \ 
+**EXIT STATUS** \
+$ echo $? (will give the status of previously executed command - 0 -for success, 1 - cmd failed during execution but cmd valid) \
+2 - Incorrect cmd usage, 127 - cmd is wrong ) \
+**GREP USAGE** \ 
+grep - It is used to search a text in a file. It needs input to search for a text "|" \
+syntax - grep [options] "string/pattern" <filename> Eg: grep "line" file1.txt \
+options ==> -i, -w, -v, -o, -n, -c, -A, -B, -C, -r, -l, -h \
+grep -i "Above" file1.txt (To ignore case sensitivity) \
+  
+
+
 
  
