@@ -30,7 +30,19 @@ grep - It is used to search a text in a file. It needs input to search for a tex
 syntax - grep [options] "string/pattern" <filename> Eg: grep "line" file1.txt \
 options ==> -i, -w, -v, -o, -n, -c, -A, -B, -C, -r, -l, -h \
 grep -i "Above" file1.txt (To ignore case sensitivity) \
-  
+grep -w "above" file1.txt (exact matching word) \
+grep -v "above" file1.txt (print everything except "above") \
+grep -o "above" file1.txt (to display just the searching word) \
+grep -n "above" file1.txt  ( to display the line number ) -no (to display line number with exact word) \
+grep -c "above" file1.txt (count of number of lines matching) or -cw (count and word match) \
+grep -A 1 "above" file1.txt (print one line after "above" match) \
+grep -B 2 "above" file1.txt (print 2 lines before above match) \
+grep -C 1 "above" file1.txt (print one line before and after above match) \
+grep -r "above" file1.txt (to search under current dir or sub directory recursively) Eg: grep -r "bash" * \
+grep -l "above" * (print only filenames) \
+grep -h "above" * (will hide the file names and will display only the line matching the text) \
+
+
 
 
 
