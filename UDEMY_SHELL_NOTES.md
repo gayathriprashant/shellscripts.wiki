@@ -17,7 +17,10 @@ or java -version 1>java_ver.txt 2>&1 (Store the error in the same file as succes
 or java -version &> java_ver.txt \
 '1>' or '2>' or '2>&1' or '&>' \
 echo [-e, -n, -E] --> \n, \t, \T, \v, \b, \r, \c,\a, \\(eliminates the special purpose \
+**Access one shell script in another shell script** \
+eg: #!/bin/bash   ./start_httpd.sh    ./stop_httpd.sh - This can be executed this way \
+**To use the variable from other scripts or create a separate variables file and call the variables** \
+Eg: file1.sh (#!/bin/bash test="Testing value"), file2.sh (#!/bin/bash  source ./file1.sh echo "$test") \
+Eg: variables(filename) (x=10 y=20), test.sh (#!/bin/bash source ./variables echo "$x, $y") \ 
 
-
-
-
+ 
