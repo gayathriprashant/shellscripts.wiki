@@ -41,9 +41,32 @@ grep -C 1 "above" file1.txt (print one line before and after above match) \
 grep -r "above" file1.txt (to search under current dir or sub directory recursively) Eg: grep -r "bash" * \
 grep -l "above" * (print only filenames) \
 grep -h "above" * (will hide the file names and will display only the line matching the text) \
-
-
-
-
-
+grep -f my_search file1.txt (my_search is a file with words like line, book, sample etc with words we need to search. This will show \
+all the words to be searched through a file \
+grep -e "line" -e "book" -e "sample" file1.txt (execute multiple search strings through "-e") \
+grep -E "line|book|sample|string" file1.txt (with pipeline multiple word match with "-E") \
+**RULES TO CREATE PATTERNS : ** \
+"|" - pipeline 
+"^" - To search for starting of the word. Eg: grep -E "^line" file1.txt \
+eg: grep -E "^Listen" /etc/httpd/conf/httpd.conf (to search only Listen 80 port number) \
+"$" - To search the word at the end of the line. Eg: grep -E "line$" file1.txt \
+"^$" - Matches the empty lines \
+"\" - To remove the purpose of any symbol. Eg: grep -E "\^" file1.txt (It will search for "^" symbol in the text if "\" used before the special symbol. 
+"." - Eg: grep -E "t..s" file1.txt, grep -E "\." file1.txt \
+"\b" - needs space before and after the string - Eg : grep -E "\bline" file1.txt \
+"?" - that character can appear 0 or more times - Eg: grep -E "thi?" file1.txt - This will show either that or this \
+"*" - Preceding character will search o or more times. Eg: grep -E "thi*" file1.txt - i can be many times \
+"+" - Atleast one time that character must be there. Eg: grep -E "xy+" file1.txt \
+"[]" - will search [TtfFgG] - will search each character individually \
+"[a-d]" - will search characters from a to d \
+"[a-dp-r]" - to search two set of sequences \
+"^[ab]" - will search only for lines starting with a or b, "[^ab]" - will search lines other than ab \
+"{N}" - number of times - eg: grep -E "xffff" file1.txt or grep -E "xf{3}" file1.txt or grep -E "xf{3,4}" file1.txt \
+Eg: grep -E "xf{2,}" file1.txt - f must be min 2 times max any time \
+[[:digit:]] - grep -E "[[:digit:]]" file1.txt - will display the lines that has numbers  
+[[:upper:]], [[:lower:]], [[:blank:]], [[:alpha:]], [[:space:]], [[:alnum:]] \
+**IMPORTANT COMMAND : ** \
+To find the ipv4 address from a file  - 10.0.9.7, 192.3.45.6, 4567.89.9.9 \ 
+Eg: cat file1.txt | grep "\b[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\b" - it will eliminate 4567 number \
+CUT COMMAND -  
  
