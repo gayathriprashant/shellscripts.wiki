@@ -30,6 +30,17 @@ systemctl status httpd || sudo systemctl start httpd (if it is not running statu
 cmd 1 && cmd2 || cmd3 ==> [[ -e "jkghsjk" ]] && echo "yes file" || echo " no file " \
 cmd1 || cmd2 && cmd3 ==> [[ -e "file1.txt" ]] || echo "There is not file" && touch file1.txt \
 if.. then.. else.. fi, if.. then.. elif.. then.. else..fi \
+**Creating backup logs ** \
+tar to zip or unzip a file, options - 
+"-c" - to create, \ 
+"-v" - verbose mode to print all the file that are archived, \
+"-p" - to preserve file and dir \
+"-z" - to compress the files \
+"-f" - to get the file name \
+timestamp=date '+%b-%d-%Y-%H-%M-%S' - To add timestamp to the backup files created \
+tar -cvpzf /etc/conf/backup/logs_${timestamp}.tar.gz Source - create cron job to run automatically \ 
+
+
 
 
 
