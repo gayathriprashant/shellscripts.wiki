@@ -74,5 +74,16 @@ cut -c 4- file1.txt, cut -c -10 file1.txt \
 FIELDS - must be separated by tab space, or if it is separated by anything else need to mention that \
 EG : cut -f 1 file1.txt, cut -f 1-3 file1.txt - This will work only if fields are separated by tab \
 root:etc:/root:file:xyz ==> cut -d ':' -f 2 file1.txt ==> output - etc - this will consider : as a delimiter \
+cut -sf 1 file1.txt (This will display only the fields that has tab space and will eliminate lines) \
+Eg : $ httpd -v ==> server version : Apache/2.4.2 () server built: oct 29 - I want only the server version value \
+$ **httpd -v | grep -E "version" | cut -d '/' -f 2 | cut -d ' ' -f 1** ==> output is 2.4.2 \
+The same above requirement can be done using awk command \
+server version : Apache/2.4.2 () ==> $ httpd -v | awk -F '[ /]' ' /version/ {print $4} ' - -F is field separator [ /] means take space and also / as field separators \
+**SYNTAX OF AWK** \
+** awk[options] '[selection criteria] {action}' inputfile** eg: awk -F '[/]' '[NR==1] { print $3 }' \
+awk options : -F, -f, -v, NR - number of Records (Condition), NF - number of Fields \
+Default delimiter for awk command is " " space \
+awk default commands : $0 - entire file, { print } - prints entire file \ 
+To reverse the fields in the output - awk '{ print $3,$1 }' file1.txt\
 
  
