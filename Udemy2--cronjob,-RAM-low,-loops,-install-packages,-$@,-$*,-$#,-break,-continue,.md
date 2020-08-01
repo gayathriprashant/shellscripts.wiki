@@ -11,6 +11,17 @@ Every 2 hours - 0 */2 * * * - every 2 hours,  0 0 1 1 * - yearly once or @yearly
  0 2 10 1 0,6 - for weekends sat or sun \
 free -mt (memory size with total) \
 mail -s "SUBJECT $(date)" <TO EMAIL ADDRESS> - To send an email alert with subject, /bin/mail - to work mail command, 0/30 * * * * \
+[[ -x httpd.conf ]] ==> To check if the file has execution permission \
+for each in $(ls).. do.. if [[ -x $each ]] .. done (this will check the execution permission of all the files in the ls list  \
+c lang type for loop : eg: for((a=1;a<=10;a++)), for(( ; ; )) ==> Infinity for loop \
+**Install packages using loops :** if [[ $(id -u) -ne 0 ]] ==> Means it is not a root user \
+if which vim &> /dev/null ==> if vim is installed it will be true, if not install vim \
+for each_pkg in vim httpd nginx .. do .. if conditions .. done, for each_pkg in $@ ==> can pass multiple as command line arguments \
+$# --> To check the number of arguments passed through CLI eg: ./package.sh vim jenkins https \
+Difference between $@ and $* --> for each in "$@" , "$*" ==> ./scripts.sh 1 2 "3 4" 5 \
+"$*" ==> 1 2 3 4 5 (this will take the cli arguments as a single value), "$@" - 1,2, 3 4, 5 (this will take each value separately) \
+break - It terminates the only the loop, exit - to come out of the script completely, continue- is to not execute one iteration and skip to the next one \
+
 
 
 
