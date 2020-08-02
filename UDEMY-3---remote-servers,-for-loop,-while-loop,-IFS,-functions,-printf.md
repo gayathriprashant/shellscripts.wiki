@@ -36,8 +36,24 @@ FOR will take as each field WHILE LOOP will take as a single line, eg: ls -lrt t
 By default WHILE LOOP will take space, if you are providing CSV, field separator must be specified \
 while "IFS"="," read line.. do.. echo .. done < filename.txt \ 
 If you dont need header of csv file filter using the command ==> cat file1.txt | awk ' NR!=1 {print}' ==> this will print everything except first line 
-
-
+**FUNCTIONS - block of code, it can be reused** \
+function_name(){...}, eg: code () { read -p " Enter num1 : " num1 ; read -p " Enter num2 : " num2 }, if then.. code (calling the function) .. fi \
+2 ways to define : function func_name { commands/ statements }, function_name() { cmds/ stmts } \
+scope of global variable and local variables ==> x=5 func_name() { local x=10 } echo "$x"(it will print 5) ==> local can be used only inside the function \
+global x=10 ==> can be used outside of a function, x=10 ==> can be used outside of a function \
+Return a variable value ==> func() {local x=10; echo "$x" } func ; y=$(func) ; echo "$y" \
+return will give exit status as output of the function ; return must have numeric value, echo is better way to use \ 
+**passing parameters to a function : ** \
+addition() { m=$1, n=$2 c=$((m+n)) echo "$c" } x=10, y=5 addition $x $y \ 
+**PRINTF COMMAND** \
+Same as echo with some advantages - printf does not give new line at the end, eg: printf "Enter a number 1:" num1 \
+To decorate the output -------test---- ==> To get on a full screen find the number of columns and rows with \
+### **$ tput cols ; tput lines** eg: 80, 25 \
+printf "%113s" " " | tr " " "-" ----------- for the entire screen \
+useful for AWK commands ==> syntax : printf "format w/ modifiers \n" "arguments "\
+%s - string, %d- integer, %f- float, eg: printf "%s %d %f\n" "$name" "$x" "$y" ==> printf with formats \
+formats with modifiers ==> "%09d" ==> will leave 9 spaces and replace with 0s ==> 000000008 \
+"%0.3f\n" ==> 9.876, 
  
 
 
