@@ -9,4 +9,10 @@ list=("${list[@]}" "berries") ==> to add arrays \
 TO REMOVE ==> unset list[2] (will remove that particular index value) \
 my_arr=(1 2 3 4) for each in ${my_arr[@]} do. done ==> this will read each value from the declared array \
 array=($(date)) ==> date is declared as array \
- 
+**AWK COMMANDS** \
+syntax : awk <options> 'pattern/commands' filename Eg: awk -F ',' 'NR==1 { print $1 }' filename.txt \
+options : -F (field separator), -v var=value (variable value), -f (to specify the file that contains awk script) \ 
+pattern/commands : '/root/' or '/version/' (can be filtered),NR==1 (num of records), NF=Number of Fields, 'NR==1 {print $1}' \
+filename.awk (save the commands that needs to be executed) ==> awk -f filename.awk 'print $1' \
+"|" one awk command can be passed as input to another awk command \
+AWK 'BEGIN {start_action} pattern/condition {action} END {End_action}'
