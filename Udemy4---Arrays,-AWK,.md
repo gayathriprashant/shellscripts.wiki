@@ -16,3 +16,5 @@ pattern/commands : '/root/' or '/version/' (can be filtered),NR==1 (num of recor
 filename.awk (save the commands that needs to be executed) ==> awk -f filename.awk 'print $1' \
 "|" one awk command can be passed as input to another awk command \
 AWK 'BEGIN {start_action} pattern/condition {action} END {End_action}'
+./filename.awk ==> #!/bin/awk -f, if running as $ awk -f filename.awk then no need to specify the shebang line \
+ab.txt ==> 2 6, cat ab.txt | awk ' {print "a="$1, "b="$2 }' \
